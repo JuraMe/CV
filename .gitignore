@@ -1,0 +1,4 @@
+node_modules/
+# личная версия с телефоном
+private/
+.DS_Store
